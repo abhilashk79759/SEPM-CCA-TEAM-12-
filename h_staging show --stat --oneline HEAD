@@ -1,0 +1,96 @@
+ .gitignore                                         |   12 [32m+[m
+ API_Design.md                                      |  111 [32m++[m
+ Component_Design.md                                |  113 [32m++[m
+ DFD_Level_0_Smart_Canteen.drawio                   |   43 [32m+[m
+ DFD_Level_0_Smart_Canteen.drawio.png               |  Bin [31m0[m -> [32m20847[m bytes
+ DFD_Level_1_Smart_Canteen.drawio                   |  214 [32m+++[m
+ DFD_Level_1_Smart_Canteen.drawio.png               |  Bin [31m0[m -> [32m120001[m bytes
+ Database_Schema.md                                 |   41 [32m+[m
+ Database_Testing.md                                |   48 [32m+[m
+ README.md                                          |   16 [32m+[m[31m-[m
+ SQL_Implementation.sql                             |  262 [32m+++[m
+ Smart Canteen System Architecture.drawio           |   49 [32m+[m
+ ...t Canteen System Architecture.drawio - Copy.pdf |  Bin [31m0[m -> [32m25118[m bytes
+ Smart_Canteen_ER_Diagram.drawio.png                |  Bin [31m0[m -> [32m129994[m bytes
+ Smart_Canteen_Order_Workflow (1).png               |  Bin [31m0[m -> [32m86767[m bytes
+ System_Architecture.md                             |   31 [32m+[m
+ UI_01_Student_Login.png                            |  Bin [31m0[m -> [32m33314[m bytes
+ UI_02_Food_Menu.png                                |  Bin [31m0[m -> [32m33446[m bytes
+ UI_03_Cart_Order.png                               |  Bin [31m0[m -> [32m43684[m bytes
+ UI_04_Payment.png                                  |  Bin [31m0[m -> [32m34292[m bytes
+ UI_05_Order_Tracking.png                           |  Bin [31m0[m -> [32m39058[m bytes
+ UI_Design.md                                       |  108 [32m++[m
+ backend/.env.example                               |   24 [32m+[m
+ backend/.gitignore                                 |    5 [32m+[m
+ backend/package-lock.json                          | 1153 [32m++++++++++++[m
+ backend/package.json                               |   21 [32m+[m
+ backend/src/app.js                                 |   43 [32m+[m
+ backend/src/auth.js                                |   34 [32m+[m
+ backend/src/db.js                                  |   29 [32m+[m
+ backend/src/dbCheck.js                             |   12 [32m+[m
+ backend/src/gateway.js                             |   59 [32m+[m
+ backend/src/notifications.js                       |   52 [32m+[m
+ backend/src/orderRepository.js                     |   48 [32m+[m
+ backend/src/routes/admin.js                        |  124 [32m++[m
+ backend/src/routes/auth.js                         |   87 [32m+[m
+ backend/src/routes/cart.js                         |   84 [32m+[m
+ backend/src/routes/food.js                         |  122 [32m++[m
+ backend/src/routes/gatewayPayments.js              |  334 [32m++++[m
+ backend/src/routes/notifications.js                |   85 [32m+[m
+ backend/src/routes/orders.js                       |  162 [32m++[m
+ backend/src/routes/paymentsPickupQueue.js          |  139 [32m++[m
+ backend/src/server.js                              |   38 [32m+[m
+ backend/src/validation.js                          |   34 [32m+[m
+ backend/src/workflow.js                            |   12 [32m+[m
+ backend/test/gateway.test.js                       |   46 [32m+[m
+ backend/test/notifications.test.js                 |   33 [32m+[m
+ backend/test/validation.test.js                    |   20 [32m+[m
+ backend/test/workflow.test.js                      |   14 [32m+[m
+ frontend/.env.example                              |    4 [32m+[m
+ frontend/.gitignore                                |    6 [32m+[m
+ frontend/README.md                                 |   82 [32m+[m
+ frontend/index.html                                |   23 [32m+[m
+ frontend/package-lock.json                         | 1893 [32m++++++++++++++++++++[m
+ frontend/package.json                              |   20 [32m+[m
+ frontend/public/favicon.svg                        |    5 [32m+[m
+ frontend/src/App.jsx                               |  115 [32m++[m
+ frontend/src/components/AppHeader.jsx              |   58 [32m+[m
+ frontend/src/components/FoodCard.jsx               |   42 [32m+[m
+ frontend/src/components/FoodDetailsDialog.jsx      |   29 [32m+[m
+ frontend/src/components/FoodImage.jsx              |   62 [32m+[m
+ frontend/src/components/Frame.jsx                  |   12 [32m+[m
+ frontend/src/components/Icons.jsx                  |   59 [32m+[m
+ frontend/src/components/Logo.jsx                   |   25 [32m+[m
+ frontend/src/components/ModeBanner.jsx             |   18 [32m+[m
+ frontend/src/components/OrderTracker.jsx           |   46 [32m+[m
+ frontend/src/components/PageHeading.jsx            |    8 [32m+[m
+ frontend/src/components/QuantityStepper.jsx        |   23 [32m+[m
+ frontend/src/components/StudentNotifications.jsx   |   72 [32m+[m
+ frontend/src/constants.js                          |   39 [32m+[m
+ frontend/src/context/AuthContext.jsx               |   84 [32m+[m
+ frontend/src/context/CartContext.jsx               |  140 [32m++[m
+ frontend/src/index.css                             |  739 [32m++++++++[m
+ frontend/src/main.jsx                              |   19 [32m+[m
+ frontend/src/pages/AdminDashboardPage.jsx          |  248 [32m+++[m
+ frontend/src/pages/AdminLoginPage.jsx              |   49 [32m+[m
+ frontend/src/pages/CartPage.jsx                    |  156 [32m++[m
+ frontend/src/pages/ConfirmationPage.jsx            |   78 [32m+[m
+ frontend/src/pages/DashboardPage.jsx               |  166 [32m++[m
+ frontend/src/pages/LoginPage.jsx                   |  263 [32m+++[m
+ frontend/src/pages/MenuPage.jsx                    |  121 [32m++[m
+ frontend/src/pages/OrderDetailsPage.jsx            |   92 [32m+[m
+ frontend/src/pages/OrdersPage.jsx                  |  131 [32m++[m
+ frontend/src/pages/PaymentPage.jsx                 |  190 [32m++[m
+ frontend/src/pages/QueuePage.jsx                   |   82 [32m+[m
+ frontend/src/pages/TrackingPage.jsx                |  262 [32m+++[m
+ frontend/src/services/canteenApi.js                |  500 [32m++++++[m
+ frontend/src/services/mockData.js                  |   66 [32m+[m
+ frontend/src/services/mockStore.js                 |  528 [32m++++++[m
+ frontend/src/utils/cartMath.js                     |   50 [32m+[m
+ frontend/src/utils/filterFood.js                   |   12 [32m+[m
+ frontend/src/utils/filterOrders.js                 |   22 [32m+[m
+ frontend/src/utils/format.js                       |   25 [32m+[m
+ frontend/src/utils/pickupSchedule.js               |   40 [32m+[m
+ frontend/src/utils/validators.js                   |   29 [32m+[m
+ frontend/vite.config.js                            |   18 [32m+[m
+ 95 files changed, 10611 insertions(+), 2 deletions(-)

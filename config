@@ -1,0 +1,13 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/abhilashk79759/SEPM-CCA-TEAM-12-.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "ayush"]
+	remote = origin
+	merge = refs/heads/ayush
